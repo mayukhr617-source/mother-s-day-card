@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>মা 💖</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+    margin:0;
+    height:100vh;
+    overflow:hidden;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:'Hind Siliguri', sans-serif;
+
+    background:#ffeef5;
+}
+
+/* FLOWERS */
+
+.flower{
+    position:absolute;
+    font-size:25px;
+    animation:fall linear infinite;
+}
+
+@keyframes fall{
+
+    from{
+        transform:translateY(-10vh);
+    }
+
+    to{
+        transform:translateY(110vh) rotate(360deg);
+    }
+}
+
+/* HEARTS */
+
+.heart{
+    position:absolute;
+    font-size:22px;
+    animation:floatUp linear infinite;
+}
+
+@keyframes floatUp{
+
+    from{
+        transform:translateY(100vh);
+        opacity:0;
+    }
+
+    to{
+        transform:translateY(-120vh);
+        opacity:1;
+    }
+}
+
+/* CARD */
+
+.card{
+    width:700px;
+    height:450px;
+    position:relative;
+    perspective:2000px;
+}
+
+/* LEFT SIDE */
+
+.cover{
+
+    width:50%;
+    height:100%;
+
+    position:absolute;
+    left:0;
+    top:0;
+
+    background:#ffd6e7;
+
+    border-radius:20px 0 0 20px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    transform-origin:left;
+
+    transition:1.5s;
+
+    z-index:5;
+
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+.cover img{
+
+    width:220px;
+    height:220px;
+
+    object-fit:cover;
+
+    border-radius:50%;
+
+    border:8px solid white;
+
+    margin-bottom:20px;
+}
+
+.cover h1{
+    color:#d63384;
+}
+
+/* OPEN EFFECT */
+
+.card.open .cover{
+
+    transform:rotateY(-160deg);
+}
+
+/* MESSAGE */
+
+.message{
+
+    width:100%;
+    height:100%;
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:40px;
+
+    box-sizing:border-box;
+
+    overflow:auto;
+
+    box-shadow:0 10px 30px rgba(0,0,0,0.15);
+}
+
+.message h2{
+
+    text-align:center;
+    color:#d63384;
+}
+
+.message p{
+
+    font-size:20px;
+    line-height:2;
+    color:#6d4b5a;
+}
+
+/* TAP */
+
+.tap{
+
+    position:absolute;
+
+    bottom:-50px;
+
+    width:100%;
+
+    text-align:center;
+
+    color:#d63384;
+
+    font-size:22px;
+
+    animation:pulse 1.5s infinite;
+}
+
+@keyframes pulse{
+
+    50%{
+        transform:scale(1.1);
+    }
+}
+
+/* MOBILE */
+
+@media(max-width:750px){
+
+    .card{
+
+        width:95vw;
+        height:85vh;
+    }
+
+    .message p{
+
+        font-size:17px;
+    }
+
+    .cover img{
+
+        width:120px;
+        height:120px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<script>
+
+/* HEARTS */
+
+for(let i=0;i<30;i++){
+
+    let heart=document.createElement('div');
+
+    heart.className='heart';
+
+    heart.innerHTML='💖';
+
+    heart.style.left=Math.random()*100+'vw';
+
+    heart.style.animationDuration=
+    (4+Math.random()*5)+'s';
+
+    document.body.appendChild(heart);
+}
+
+/* FLOWERS */
+
+const flowers=['🌷','🌸','🌹','💐'];
+
+for(let i=0;i<35;i++){
+
+    let flower=document.createElement('div');
+
+    flower.className='flower';
+
+    flower.innerHTML=
+    flowers[Math.floor(Math.random()*flowers.length)];
+
+    flower.style.left=Math.random()*100+'vw';
+
+    flower.style.animationDuration=
+    (5+Math.random()*7)+'s';
+
+    document.body.appendChild(flower);
+}
+
+</script>
+
+<div class="card" id="card">
+
+<div class="cover">
+
+<img src="maa.jpeg">
+
+<h1>শুভ মা দিবস 🌷</h1>
+
+</div>
+
+<div class="message">
+
+<h2>আমার প্রিয় মা 💖</h2>
+
+<p>
+মা,
+তুমি আমার জীবনের সবচেয়ে সুন্দর আশীর্বাদ।
+তোমার ভালোবাসা ছাড়া
+আমার পৃথিবী অসম্পূর্ণ।
+</p>
+
+<p>
+তুমি সবসময় আমাকে আগলে রেখেছো,
+ভালোবেসেছো,
+আর শক্তি দিয়েছো।
+</p>
+
+<p>
+আমি যত বড়ই হয়ে যাই,
+তোমার কাছে আমি সবসময় তোমার ছোট্ট সন্তানই থাকবো 🌷
+</p>
+
+<p>
+তোমার হাসি আমার শান্তি।
+তোমার ভালোবাসা আমার সবচেয়ে বড় শক্তি।
+</p>
+
+<p>
+ধন্যবাদ মা,
+সবসময় আমার পাশে থাকার জন্য 💖
+</p>
+
+<p>
+আমি তোমাকে পৃথিবীর সবকিছুর চেয়েও বেশি ভালোবাসি 🌹
+</p>
+
+<h2>
+🌷 শুভ মা দিবস 🌷
+</h2>
+
+</div>
+
+<div class="tap">
+
+কার্ডটি খুলুন 💌
+
+</div>
+
+</div>
+
+<script>
+
+const card=document.getElementById('card');
+
+card.addEventListener('click',()=>{
+
+    card.classList.toggle('open');
+});
+
+</script>
+
+</body>
+</html>
